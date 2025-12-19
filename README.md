@@ -21,7 +21,7 @@ This demo illustrates three scenarios:
 
 1. **Clone and install dependencies:**
    ```bash
-   git clone https://github.com/dheerajvanamala/Tracing-Span-Links-Demo
+   git clone https://github.com/dheeraj-vanamala/Tracing-Span-Links-Demo
    cd Tracing-Span-Links-Demo
    pip install -r requirements.txt
    ```
